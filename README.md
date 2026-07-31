@@ -124,5 +124,3 @@ Karen is an MCP *client*. Veronica is the infrastructure layer — any project c
 - API webhook for reminder notifications not implemented
 
 ---
-
-*Source code is private.*
