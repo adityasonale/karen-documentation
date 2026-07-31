@@ -125,10 +125,4 @@ Karen is an MCP *client*. Veronica is the infrastructure layer — any project c
 
 ---
 
-## Demo
-
-> Demo videos coming soon.
-
----
-
 *Source code is private.*
